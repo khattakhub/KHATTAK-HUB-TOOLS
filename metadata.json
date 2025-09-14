@@ -1,0 +1,5 @@
+{
+  "name": "khattakhub.tools",
+  "description": "A clean, minimal, and fully responsive web application featuring 7 essential problem-solving tools: Text Summarizer, Grammar Checker, Image to Text (OCR), Unit Converter, Currency Converter, PDF Tools, and an AI Chat Bot.",
+  "requestFramePermissions": []
+}
